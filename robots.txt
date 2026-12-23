@@ -1,0 +1,13 @@
+# Search engines may fetch pages so that they can read the noindex tag.
+# Link-preview fetchers are allowed. Everything else is blocked.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daum
+User-agent: Daumoa
+User-agent: kakaotalk-scrap
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Disallow: /
